@@ -1,0 +1,40 @@
+@media (max-width:768px) {
+    .container {
+        height: auto;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    body {
+        margin: 10px;
+    }
+
+    .todo-bar input {
+        padding: 8px 90px 8px 10px;
+    }
+    .todo-bar button{
+        padding: 8px 17px;;
+    }
+    .todo-text{
+        width: 30px;
+    }
+
+}
+
+
+@media (max-width:468px) {
+     .todo-bar input {
+        width: 240px;
+    }
+    
+    .todo-bar button {
+        right: 2%;
+    }
+
+    .todo-text{
+        width: 30px;
+    }
+   
+}
